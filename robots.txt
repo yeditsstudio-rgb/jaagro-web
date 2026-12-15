@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jaagro.vercel.app/sitemap.xml
+Sitemap: https://jaagroapp.vercel.app/sitemap.xml
