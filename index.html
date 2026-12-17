@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jaagro (जाग्रो) – Study Awake App | Download APK for Android</title>
-<meta name="description" content="Jaagro (जाग्रो) is an Android study app that watches your eyes and rings an alert when you doze off. NCERT-style textbooks for Class 6 to 12 in English and Hindi. Download the Jaagro APK.">
+<meta name="description" content="Jaagro (जाग्रो) is an Android study app. The front camera spots closed eyes and rings an alert. Also NCERT books for Class 6 to 12 in English and Hindi, a Doubt Solver, a Study Planner and study tracking. No ads. Download the APK.">
 <meta name="keywords" content="Jaagro, जाग्रो, Jaagro app, Jaagro APK, study app, stay awake while studying, sleep alert app, anti sleep alarm, Class 6 to 12 books, Hindi medium books app">
 <meta name="author" content="Jaagro">
 <meta name="google-site-verification" content="Njlp_m9GcOZLvFzpaRXCKnE-TM-SJdTGIyaGvIHXap8" />
@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="The study app that won't let you sleep. Download the Jaagro Android APK.">
 <meta name="twitter:image" content="https://jaagroapp.vercel.app/logo.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MobileApplication","name":"Jaagro","alternateName":["जाग्रो","Jaagro App"],"operatingSystem":"ANDROID","applicationCategory":"EducationalApplication","description":"Android study app that watches your eyes and rings an alert when you doze off. Includes textbooks for Class 6 to 12 in English and Hindi medium.","image":"https://jaagroapp.vercel.app/logo.png","url":"https://jaagroapp.vercel.app/","downloadUrl":"https://github.com/yeditsstudio-rgb/jaagro-web/releases/latest/download/Jaagro.apk","inLanguage":["en","hi"]}
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Jaagro","alternateName":["जाग्रो","Jaagro App"],"operatingSystem":"ANDROID","applicationCategory":"EducationalApplication","description":"Android study app that detects closed eyes and rings an alert. Includes NCERT books for Class 6 to 12 in English and Hindi, a Doubt Solver, a Study Planner and study tracking. No ads.","screenshot":["https://jaagroapp.vercel.app/home.webp","https://jaagroapp.vercel.app/classes.webp","https://jaagroapp.vercel.app/chapters.webp","https://jaagroapp.vercel.app/planner.webp","https://jaagroapp.vercel.app/studytime.webp","https://jaagroapp.vercel.app/doubt.webp","https://jaagroapp.vercel.app/alerts.webp"],"featureList":["Closed-eye alert in Study Mode","Study time tracking with goal and streak","NCERT books Class 6 to 12 with offline reading","Doubt Solver by text or photo","Study Planner with reminders","No ads, on-device camera processing"],"image":"https://jaagroapp.vercel.app/logo.png","url":"https://jaagroapp.vercel.app/","downloadUrl":"https://github.com/yeditsstudio-rgb/jaagro-web/releases/latest/download/Jaagro.apk","inLanguage":["en","hi"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&family=Space+Mono:wght@700&display=swap">
@@ -36,7 +36,7 @@
   --f-display:"Unbounded",ui-sans-serif,system-ui,sans-serif;
   --f-body:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"Space Mono",ui-monospace,Menlo,monospace;
-  --R:360px; --PW:170px;
+  --R:330px; --PW:160px;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -62,17 +62,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
 .scene{position:relative;height:clamp(420px,62vw,600px);perspective:1500px;display:grid;place-items:center}
 .word{position:absolute;inset:auto 0 50% 0;transform:translateY(50%);text-align:center;font:900 clamp(4rem,17vw,14rem)/1 var(--f-display);letter-spacing:-.04em;
   color:transparent;-webkit-text-stroke:1.5px rgba(120,130,255,.28);user-select:none;pointer-events:none}
-.ring{position:absolute;width:var(--PW);aspect-ratio:9/18.5;transform-style:preserve-3d;animation:spin 36s linear infinite;transform:rotateX(-8deg)}
+.ring{position:absolute;width:var(--PW);aspect-ratio:9/19.4;transform-style:preserve-3d;animation:spin 36s linear infinite;transform:rotateX(-8deg)}
 .scene:hover .ring{animation-play-state:paused}
 @keyframes spin{from{transform:rotateX(-8deg) rotateY(0)}to{transform:rotateX(-8deg) rotateY(-360deg)}}
 .ring figure{position:absolute;inset:0;margin:0;border-radius:24px;padding:6px;background:linear-gradient(150deg,#2e33a0,#0b0d33);
   box-shadow:0 0 0 1px rgba(140,150,255,.3),0 0 40px -6px rgba(120,80,255,.6);backface-visibility:hidden}
 .ring figure img{width:100%;height:100%;object-fit:cover;border-radius:19px;display:block}
-.ring figure:nth-child(1){transform:rotateY(0deg) translateZ(var(--R))}
-.ring figure:nth-child(2){transform:rotateY(72deg) translateZ(var(--R))}
-.ring figure:nth-child(3){transform:rotateY(144deg) translateZ(var(--R))}
-.ring figure:nth-child(4){transform:rotateY(216deg) translateZ(var(--R))}
-.ring figure:nth-child(5){transform:rotateY(288deg) translateZ(var(--R))}
+.ring figure:nth-child(1){transform:rotateY(0.0deg) translateZ(var(--R))}
+.ring figure:nth-child(2){transform:rotateY(51.43deg) translateZ(var(--R))}
+.ring figure:nth-child(3){transform:rotateY(102.86deg) translateZ(var(--R))}
+.ring figure:nth-child(4){transform:rotateY(154.29deg) translateZ(var(--R))}
+.ring figure:nth-child(5){transform:rotateY(205.71deg) translateZ(var(--R))}
+.ring figure:nth-child(6){transform:rotateY(257.14deg) translateZ(var(--R))}
+.ring figure:nth-child(7){transform:rotateY(308.57deg) translateZ(var(--R))}
 .core{position:relative;z-index:2;width:clamp(110px,18vw,170px);aspect-ratio:1;max-width:100%}
 .core img{width:100%;border-radius:24%;box-shadow:0 0 90px rgba(80,120,255,.7);animation:float 5s ease-in-out infinite}
 .core::before,.core::after{content:"";position:absolute;inset:-22%;border-radius:50%;border:1px solid rgba(66,224,255,.45);animation:pulse 3.2s ease-out infinite}
@@ -114,11 +116,12 @@ section{padding-block:80px}
 .tile p{margin:0;color:var(--muted);font-size:.95rem}
 .t1{grid-column:span 4;background:linear-gradient(140deg,#2440d8,#6a2fe0)}
 .t1 p{color:#dfe2ff}
-.t2{grid-column:span 2}.t3,.t4,.t5{grid-column:span 2}
+.t2{grid-column:span 2}.t3,.t4,.t5{grid-column:span 2}.t6{grid-column:span 6;display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:linear-gradient(120deg,rgba(53,93,255,.22),rgba(148,64,255,.2))}.t6 h3{margin:0}.t6 .pills{margin:0}.t6 .tag{width:100%}
+.fl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}.fl li{position:relative;padding-left:22px;color:var(--muted);font-size:.95rem}.t1 .fl li{color:#e4e7ff}.fl li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:3px;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
 .big{font:900 clamp(2.6rem,6vw,4rem)/1 var(--f-display)}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .pills span{font-size:.82rem;padding:5px 11px;border-radius:999px;background:rgba(4,5,26,.5);border:1px solid var(--line)}
-@media(max-width:860px){.bento{grid-template-columns:1fr 1fr}.t1,.t2,.t3,.t4,.t5{grid-column:span 2}}
+@media(max-width:860px){.bento{grid-template-columns:1fr 1fr}.t1,.t2,.t3,.t4,.t5,.t6{grid-column:span 2}}
 
 /* install */
 .tl{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:0}
@@ -148,18 +151,20 @@ footer{padding-block:30px;border-top:1px solid var(--line);color:var(--muted);fo
   <div class="scene" aria-hidden="false">
     <div class="word" aria-hidden="true">JAAGRO</div>
     <div class="ring" aria-label="App screens">
-      <figure><img src="home.webp" alt="Study Mode home screen"></figure>
-      <figure><img src="classes.webp" alt="Class picker"></figure>
-      <figure><img src="subjects.webp" alt="Subjects list"></figure>
-      <figure><img src="book.webp" alt="Textbook screen"></figure>
-      <figure><img src="alerts.webp" alt="Alert settings"></figure>
+      <figure><img src="home.webp" alt="Home screen with Study Mode and daily goal"></figure>
+      <figure><img src="classes.webp" alt="Choose your class, 6 to 12, English or Hindi medium"></figure>
+      <figure><img src="chapters.webp" alt="Chapter-wise NCERT book with offline download"></figure>
+      <figure><img src="planner.webp" alt="Study Planner with daily sessions"></figure>
+      <figure><img src="studytime.webp" alt="Daily study time chart"></figure>
+      <figure><img src="doubt.webp" alt="Doubt Solver giving a step-by-step answer"></figure>
+      <figure><img src="alerts.webp" alt="Alert message, sound and delay settings"></figure>
     </div>
     <div class="core"><img src="logo.png" alt="Jaagro app icon"></div>
   </div>
   <div class="wrap hero-copy">
     <span class="tag">Jaagro · जाग्रो</span>
     <h1>The study app that <em>won't let you sleep</em></h1>
-    <p>Jaagro watches your eyes while you study and rings an alert the moment you start to doze. Textbooks for Class 6 to 12 are built in.</p>
+    <p>Jaagro watches your eyes while you study and rings an alert the moment you start to doze. Get NCERT books for Class 6 to 12, a Doubt Solver and a Study Planner in the same app.</p>
     <a class="btn" href="https://github.com/yeditsstudio-rgb/jaagro-web/releases/latest/download/Jaagro.apk" rel="noopener">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
       Download APK
@@ -187,15 +192,42 @@ footer{padding-block:30px;border-top:1px solid var(--line);color:var(--muted);fo
   </div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
-  <span class="tag">What's inside</span>
-  <h2 style="margin-top:12px">One app for staying awake and studying</h2>
+<section id="features" style="padding-top:0"><div class="wrap">
+  <span class="tag">Key features</span>
+  <h2 style="margin-top:12px">Stay awake, study smart</h2>
   <div class="bento">
-    <div class="tile t1"><span class="tag" style="color:#bff4ff">Study Mode</span><h3>One tap to start</h3><p>Turn on Study Mode and the timer starts. Jaagro counts your alerts so you can see how focused the session was.</p></div>
-    <div class="tile t2"><div class="big">1.5s</div><h3>Default alert delay</h3><p>Slide it shorter or longer.</p></div>
-    <div class="tile t3"><span class="tag">Books</span><h3>Class 6 to 12</h3><p>Open textbooks in the app or download them.</p><div class="pills"><span>Maths</span><span>Science</span><span>SST</span><span>English</span><span>Hindi</span><span>Sanskrit</span></div></div>
-    <div class="tile t4"><span class="tag">Language</span><h3>English &amp; हिन्दी माध्यम</h3><p>Switch medium with one tap at the top of the Books tab.</p></div>
-    <div class="tile t5"><span class="tag">Sounds</span><h3>Your wake-up call</h3><p>Pick a sound and write your own message.</p><div class="pills"><span>🔔 Beep</span><span>⚡ Alert</span><span>🚨 Siren</span><span>🎵 Ringtone</span></div></div>
+    <div class="tile t1"><span class="tag" style="color:#bff4ff">Study Mode</span><h3>Closes your eyes? Jaagro rings.</h3>
+      <ul class="fl">
+        <li>Front camera detects closed eyes and sounds an alert.</li>
+        <li>Alert delay from 0.8 seconds to 2 minutes.</li>
+        <li>Beep, alert, siren, your own ringtone or no sound. Vibration is always on.</li>
+        <li>Works with the screen locked or in other apps, with an "I am awake" card on screen.</li>
+        <li>Camera images are processed on the phone and never recorded or uploaded.</li>
+      </ul></div>
+    <div class="tile t2"><span class="tag">Study tracking</span><h3>See your effort add up</h3>
+      <ul class="fl">
+        <li>Daily and weekly study time, a goal ring and a streak.</li>
+        <li>Counts time only while Study Mode is on and your face is visible.</li>
+      </ul></div>
+    <div class="tile t3"><span class="tag">Books</span><h3>NCERT books, Class 6 to 12</h3>
+      <ul class="fl">
+        <li>English and Hindi medium.</li>
+        <li>Chapter-wise open and download, with offline reading.</li>
+        <li>Extra folders for notes and other books.</li>
+      </ul></div>
+    <div class="tile t4"><span class="tag">Doubt Solver</span><h3>Stuck? Ask Jaagro</h3>
+      <ul class="fl">
+        <li>Ask by text or photo, from the camera or gallery.</li>
+        <li>Step-by-step answers in the language you asked in.</li>
+      </ul></div>
+    <div class="tile t5"><span class="tag">Study Planner</span><h3>Plan every session</h3>
+      <ul class="fl">
+        <li>Timetable with list and time-grid views.</li>
+        <li>Reminders 10 minutes before each session.</li>
+        <li>Smart suggestions, pending topics and a weekly report.</li>
+      </ul></div>
+    <div class="tile t6"><span class="tag">Privacy</span><h3>Your data stays yours</h3>
+      <div class="pills"><span>No ads</span><span>No selling of data</span><span>Delete your account in the app</span><span>Camera never recorded</span></div></div>
   </div>
 </div></section>
 
